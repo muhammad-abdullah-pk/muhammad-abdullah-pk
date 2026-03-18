@@ -69,7 +69,7 @@
     <td width="50%">
       <h3 align="center">🌐 Portfolio Website</h3>
       <div align="center">
-        <a href="[https://muhammad-abdullah-pk.netlify.app/]" target="_blank">
+        <a href="[https://muhammad-abdullah-pk.netlify.app]" target="_blank">
           <img src="https://img.shields.io/badge/LIVE%20SITE-F0A500?style=for-the-badge&logo=netlify&logoColor=050d1f" alt="Portfolio"/>
         </a>
         <p><strong>Built from Scratch • No Templates</strong></p>
